@@ -1,0 +1,21 @@
+<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Scegli la hero</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: semplice, per scegliere. IDEA: tavolo delle prove. PICTURE: le 4 hero vere. COLOUR: bianco e verde NTS. LAYOUT: griglia 2x2 */
+:root{color-scheme:light}*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#f4f4f1;color:#0c100e;font:16px/1.5 Manrope,Arial,sans-serif}
+header{padding:32px max(5vw,16px) 8px}h1{font-size:32px;line-height:1.1;margin:0 0 8px}header p{margin:0;max-width:760px;color:#3a423d}
+.g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;padding:24px max(5vw,16px) 48px}
+figure{margin:0;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 10px 30px -18px rgba(0,0,0,.35)}
+figure img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top}
+figcaption{padding:16px 18px 20px}figcaption b{display:block;font-size:20px;margin-bottom:4px}figcaption span{color:#3a423d}
+.l{display:inline-block;background:#00B24D;color:#fff;font-weight:800;border-radius:6px;padding:2px 10px;margin-right:8px}
+@media(max-width:700px){.g{grid-template-columns:1fr}}
+</style></head><body>
+<header><h1>Quale hero per la landing del bonus?</h1><p>Quattro hero vere, semplici e pulite. Dimmi la lettera: la copio identica con la nostra foto, il titolo «Cargo bike elettrica con bonus Lombardia» e il bottone «Vedi le cargo».</p></header>
+<div class="g">
+<figure><img src="A-tern.webp" alt="Hero del sito Tern: foto a tutto schermo di una mamma con due bambini su una cargo bike"><figcaption><b><span class="l">A</span>Tern · sito vero di cargo bike</b><span>Foto vera a tutto schermo (da noi: la mamma con la bimba sulla Myland Ohana), titolo in basso al centro, una riga sotto.</span></figcaption></figure>
+<figure><img src="B-urbanarrow.webp" alt="Hero del sito Urban Arrow: titolo grande a sinistra su foto e due bottoni"><figcaption><b><span class="l">B</span>Urban Arrow · sito vero di cargo bike</b><span>Titolo grande a sinistra sulla foto, una frase, due bottoni. Molto da negozio serio.</span></figcaption></figure>
+<figure><img src="C-reveal.webp" alt="Reveal Hero di MotionSites: fondo chiaro, titolo a sinistra e foto a destra"><figcaption><b><span class="l">C</span>Reveal Hero · MotionSites</b><span>Fondo chiaro, titolo a sinistra, un bottone; a destra la foto (da noi la cargo bike).</span></figcaption></figure>
+<figure><img src="D-halden.webp" alt="Halden Hero di MotionSites: fondo chiaro, titolo grande e fila di loghi sotto"><figcaption><b><span class="l">D</span>Halden Hero · MotionSites</b><span>Fondo chiaro, titolo grande, un bottone; sotto una fila di garanzie (spedizione, garanzia 24 mesi, showroom Modena, documenti del bando).</span></figcaption></figure>
+</div></body></html>
